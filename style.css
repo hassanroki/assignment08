@@ -1,0 +1,21 @@
+body{
+    font-family: 'Poppins', sans-serif;
+}
+
+.hero{
+    background-image: url('background.jpg');
+    background-position: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    color: #fff;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.menu-item img{
+    height: 200px;
+    object-fit: cover;
+}
